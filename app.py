@@ -126,3 +126,5 @@ def create_app(config_path=None):
 
 
 app = create_app()
+
+THIS_IS_AN_INTENTIONAL_ERROR
